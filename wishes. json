@@ -1,0 +1,391 @@
+{
+  "id": "s1",
+  "name": "Scrivania",
+  "cat": "📜 Casa & Arredo",
+  "level": "🔥 Lo voglio tanto",
+  "price": null,
+  "link": "https://amzn.eu/d/08ylmMKr",
+  "note": "",
+  "by": ""
+ },
+ {
+  "id": "s2",
+  "name": "Sedia",
+  "cat": "📜 Casa & Arredo",
+  "level": "🔥 Lo voglio tanto",
+  "price": null,
+  "link": "https://amzn.eu/d/03dZ6JIx",
+  "note": "",
+  "by": ""
+ },
+ {
+  "id": "s3",
+  "name": "Libreria",
+  "cat": "📜 Casa & Arredo",
+  "level": "🔥 Lo voglio tanto",
+  "price": null,
+  "link": "https://amzn.eu/d/010zzG1T",
+  "note": "",
+  "by": ""
+ },
+ {
+  "id": "s4",
+  "name": "Serratura",
+  "cat": "📜 Casa & Arredo",
+  "level": "🔥 Lo voglio tanto",
+  "price": null,
+  "link": "https://amzn.eu/d/0glRSL3B",
+  "note": "",
+  "by": ""
+ },
+ {
+  "id": "s5",
+  "name": "Pianta",
+  "cat": "📜 Casa & Arredo",
+  "level": "🔥 Lo voglio tanto",
+  "price": null,
+  "link": "https://amzn.eu/d/01pxXZDz",
+  "note": "",
+  "by": ""
+ },
+ {
+  "id": "s6",
+  "name": "Lampada One Piece",
+  "cat": "📜 Casa & Arredo",
+  "level": "🔥 Lo voglio tanto",
+  "price": null,
+  "link": "https://amzn.eu/d/08f4TkkL",
+  "note": "",
+  "by": ""
+ },
+ {
+  "id": "s7",
+  "name": "Lampada Goku",
+  "cat": "📜 Casa & Arredo",
+  "level": "🔥 Lo voglio tanto",
+  "price": null,
+  "link": "https://amzn.eu/d/05NgtauP",
+  "note": "",
+  "by": ""
+ },
+ {
+  "id": "s8",
+  "name": "Edifier W820NB",
+  "cat": "⚔️ Tech & Gadget",
+  "level": "🔥 Lo voglio tanto",
+  "price": 89,
+  "link": "https://amzn.eu/d/0aDG8u4e",
+  "note": "",
+  "by": ""
+ },
+ {
+  "id": "s9",
+  "name": "Edifier W800BT Pro",
+  "cat": "⚔️ Tech & Gadget",
+  "level": "🔥 Lo voglio tanto",
+  "price": 45,
+  "link": "https://amzn.eu/d/09sw1icb",
+  "note": "",
+  "by": ""
+ },
+ {
+  "id": "s10",
+  "name": "DJI Osmo Pocket 3",
+  "cat": "⚔️ Tech & Gadget",
+  "level": "🔥 Lo voglio tanto",
+  "price": 296,
+  "link": "https://amzn.eu/d/0hEuDY4P",
+  "note": "",
+  "by": ""
+ },
+ {
+  "id": "s11",
+  "name": "DJI Osmo Pocket 4",
+  "cat": "⚔️ Tech & Gadget",
+  "level": "🧭 Carino",
+  "price": 479,
+  "link": "https://amzn.eu/d/0fAbnfzI",
+  "note": "",
+  "by": ""
+ },
+ {
+  "id": "s12",
+  "name": "Logitech MX Master 3S",
+  "cat": "⚔️ Tech & Gadget",
+  "level": "🔥 Lo voglio tanto",
+  "price": 99,
+  "link": "https://amzn.eu/d/028VN5pV",
+  "note": "",
+  "by": ""
+ },
+ {
+  "id": "s13",
+  "name": "Echo Dot",
+  "cat": "⚔️ Tech & Gadget",
+  "level": "🔥 Lo voglio tanto",
+  "price": 34,
+  "link": "https://amzn.eu/d/07BS8kL3",
+  "note": "",
+  "by": ""
+ },
+ {
+  "id": "s14",
+  "name": "SMALLRIG Phone Cage",
+  "cat": "⚔️ Tech & Gadget",
+  "level": "🔥 Lo voglio tanto",
+  "price": 51,
+  "link": "https://amzn.eu/d/05tow8S5",
+  "note": "",
+  "by": ""
+ },
+ {
+  "id": "s15",
+  "name": "Lexar ES5 Portatile SSD",
+  "cat": "⚔️ Tech & Gadget",
+  "level": "🔥 Lo voglio tanto",
+  "price": 209,
+  "link": "https://amzn.eu/d/00wxwUzP",
+  "note": "",
+  "by": ""
+ },
+ {
+  "id": "s16",
+  "name": "NEEWER Filtro ND",
+  "cat": "⚔️ Tech & Gadget",
+  "level": "🔥 Lo voglio tanto",
+  "price": 49,
+  "link": "https://amzn.eu/d/0hVddr5C",
+  "note": "",
+  "by": ""
+ },
+ {
+  "id": "s17",
+  "name": "DJI Mic Mini",
+  "cat": "⚔️ Tech & Gadget",
+  "level": "🔥 Lo voglio tanto",
+  "price": 99,
+  "link": "https://amzn.eu/d/03kxGdi6",
+  "note": "",
+  "by": ""
+ },
+ {
+  "id": "s18",
+  "name": "UGREEN MagFlow Air",
+  "cat": "⚔️ Tech & Gadget",
+  "level": "🧭 Carino",
+  "price": 89,
+  "link": "https://amzn.eu/d/01efgrxX",
+  "note": "",
+  "by": ""
+ },
+ {
+  "id": "s19",
+  "name": "SMALLRIG Vibe P108 Pro",
+  "cat": "⚔️ Tech & Gadget",
+  "level": "🔥 Lo voglio tanto",
+  "price": 34,
+  "link": "https://amzn.eu/d/060YgR7z",
+  "note": "",
+  "by": ""
+ },
+ {
+  "id": "s20",
+  "name": "Victiv Treppiede",
+  "cat": "⚔️ Tech & Gadget",
+  "level": "🔥 Lo voglio tanto",
+  "price": 49,
+  "link": "https://amzn.eu/d/0dtalyal",
+  "note": "",
+  "by": ""
+ },
+ {
+  "id": "s21",
+  "name": "NEEWER Kit Vlogging",
+  "cat": "⚔️ Tech & Gadget",
+  "level": "🔥 Lo voglio tanto",
+  "price": 89,
+  "link": "https://amzn.eu/d/0fQYK5Hy",
+  "note": "",
+  "by": ""
+ },
+ {
+  "id": "s22",
+  "name": "Xiaomi TV",
+  "cat": "⚔️ Tech & Gadget",
+  "level": "🔥 Lo voglio tanto",
+  "price": 159,
+  "link": "https://amzn.eu/d/0gYUrjtJ",
+  "note": "Va bene qualsiasi tv (anche non Smart). Caratteristiche a cui prestare attenzione:\n1. Non troppo grande\n2. Presenza di entrata HDMI",
+  "by": ""
+ },
+ {
+  "id": "s23",
+  "name": "OtterBox Cover",
+  "cat": "⚔️ Tech & Gadget",
+  "level": "🧭 Carino",
+  "price": 49,
+  "link": "https://amzn.eu/d/0jiNfflN",
+  "note": "Va bene qualsiasi cover. Caratteristiche a cui prestare attenzione:\n1. Plastica dura resistente",
+  "by": ""
+ },
+ {
+  "id": "s24",
+  "name": "Amazfit Active 2",
+  "cat": "⚔️ Tech & Gadget",
+  "level": "🔥 Lo voglio tanto",
+  "price": 109.9,
+  "link": "https://it.amazfit.com/products/amazfit-active-2?variant=47643665105142",
+  "note": "Pelle nera, versione Premium (NFC)",
+  "by": ""
+ },
+ {
+  "id": "s25",
+  "name": "Amazfit Bip 6",
+  "cat": "⚔️ Tech & Gadget",
+  "level": "🔥 Lo voglio tanto",
+  "price": 79.9,
+  "link": "https://it.amazfit.com/products/amazfit-bip-6",
+  "note": "",
+  "by": ""
+ },
+ {
+  "id": "s26",
+  "name": "Calzini Adidas",
+  "cat": "👒 Stile & Moda",
+  "level": "🔥 Lo voglio tanto",
+  "price": null,
+  "link": "https://amzn.eu/d/02HCWwqP",
+  "note": "",
+  "by": ""
+ },
+ {
+  "id": "s27",
+  "name": "Nike",
+  "cat": "👒 Stile & Moda",
+  "level": "🔥 Lo voglio tanto",
+  "price": null,
+  "link": "https://amzn.eu/d/0f3UpcOh",
+  "note": "",
+  "by": ""
+ },
+ {
+  "id": "s28",
+  "name": "Nike Quarter",
+  "cat": "👒 Stile & Moda",
+  "level": "🔥 Lo voglio tanto",
+  "price": null,
+  "link": "https://amzn.eu/d/0f2Pse3t",
+  "note": "",
+  "by": ""
+ },
+ {
+  "id": "s29",
+  "name": "Cintura Levi’s",
+  "cat": "👒 Stile & Moda",
+  "level": "🔥 Lo voglio tanto",
+  "price": null,
+  "link": "https://amzn.eu/d/0bPvQAtk",
+  "note": "Taglia 95 cm",
+  "by": ""
+ },
+ {
+  "id": "s30",
+  "name": "Costume Luffy Wano",
+  "cat": "👒 Stile & Moda",
+  "level": "🔥 Lo voglio tanto",
+  "price": null,
+  "link": "https://luffy-store.com/Prodotto/costume-cosplay-luffy-wano/",
+  "note": "",
+  "by": ""
+ },
+ {
+  "id": "s31",
+  "name": "Funko Pop Luffy",
+  "cat": "💰 Altro",
+  "level": "🔥 Lo voglio tanto",
+  "price": null,
+  "link": "https://amzn.eu/d/0gf9BvgK",
+  "note": "",
+  "by": ""
+ },
+ {
+  "id": "s32",
+  "name": "Funko Pop Sanji",
+  "cat": "💰 Altro",
+  "level": "🔥 Lo voglio tanto",
+  "price": null,
+  "link": "https://amzn.eu/d/0apqNV3E",
+  "note": "",
+  "by": ""
+ },
+ {
+  "id": "s33",
+  "name": "Funko Pop Nico",
+  "cat": "💰 Altro",
+  "level": "🔥 Lo voglio tanto",
+  "price": null,
+  "link": "https://amzn.eu/d/08CTS7fx",
+  "note": "",
+  "by": ""
+ },
+ {
+  "id": "s34",
+  "name": "Funko Pop Zoro",
+  "cat": "💰 Altro",
+  "level": "🔥 Lo voglio tanto",
+  "price": null,
+  "link": "https://amzn.eu/d/0iwailcp",
+  "note": "",
+  "by": ""
+ },
+ {
+  "id": "s35",
+  "name": "Gioco da tavolo (1)",
+  "cat": "💰 Altro",
+  "level": "🔥 Lo voglio tanto",
+  "price": null,
+  "link": "https://amzn.eu/d/02gvJRJP",
+  "note": "",
+  "by": ""
+ },
+ {
+  "id": "s36",
+  "name": "Spietato",
+  "cat": "💰 Altro",
+  "level": "🔥 Lo voglio tanto",
+  "price": null,
+  "link": "https://amzn.eu/d/0cxLgcCT",
+  "note": "",
+  "by": ""
+ },
+ {
+  "id": "s37",
+  "name": "Gioco da tavolo (2)",
+  "cat": "💰 Altro",
+  "level": "🔥 Lo voglio tanto",
+  "price": null,
+  "link": "https://amzn.eu/d/09J7UQJV",
+  "note": "",
+  "by": ""
+ },
+ {
+  "id": "s38",
+  "name": "Punish Me Daddy",
+  "cat": "💰 Altro",
+  "level": "🔥 Lo voglio tanto",
+  "price": null,
+  "link": "https://amzn.eu/d/0b8amN98",
+  "note": "",
+  "by": ""
+ },
+ {
+  "id": "s39",
+  "name": "Calcetto",
+  "cat": "💰 Altro",
+  "level": "🔥 Lo voglio tanto",
+  "price": null,
+  "link": "https://amzn.eu/d/063eFKDH",
+  "note": "",
+  "by": ""
+ }
+]
