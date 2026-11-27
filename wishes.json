@@ -1,52 +1,52 @@
 [
-{
+ {
   "id": "s1",
-  "name": "Scrivania",
+  "name": "Coleshome Scrivania",
   "cat": "📜 Casa & Arredo",
   "level": "🔥 Lo voglio tanto",
-  "price": null,
+  "price": 82,
   "link": "https://amzn.eu/d/08ylmMKr",
   "note": "",
   "by": ""
  },
  {
   "id": "s2",
-  "name": "Sedia",
+  "name": "Yaheetech Sedia",
   "cat": "📜 Casa & Arredo",
   "level": "🔥 Lo voglio tanto",
-  "price": null,
+  "price": 89,
   "link": "https://amzn.eu/d/03dZ6JIx",
   "note": "",
   "by": ""
  },
  {
   "id": "s3",
-  "name": "Libreria",
+  "name": "Libreria FirFurd",
   "cat": "📜 Casa & Arredo",
   "level": "🔥 Lo voglio tanto",
-  "price": null,
+  "price": 137,
   "link": "https://amzn.eu/d/010zzG1T",
   "note": "",
   "by": ""
  },
  {
   "id": "s4",
-  "name": "Serratura",
+  "name": "Serratura intelligente",
   "cat": "📜 Casa & Arredo",
   "level": "🔥 Lo voglio tanto",
-  "price": null,
+  "price": 58,
   "link": "https://amzn.eu/d/0glRSL3B",
   "note": "",
   "by": ""
  },
  {
   "id": "s5",
-  "name": "Pianta",
+  "name": "STRELITZIA NICOLAI",
   "cat": "📜 Casa & Arredo",
   "level": "🔥 Lo voglio tanto",
-  "price": null,
+  "price": 69,
   "link": "https://amzn.eu/d/01pxXZDz",
-  "note": "",
+  "note": "Va bene qualsiasi pianta per interni. Il link è solo un riferimento al genere di pianta che mi piace",
   "by": ""
  },
  {
@@ -54,17 +54,17 @@
   "name": "Lampada One Piece",
   "cat": "📜 Casa & Arredo",
   "level": "🔥 Lo voglio tanto",
-  "price": null,
+  "price": 29,
   "link": "https://amzn.eu/d/08f4TkkL",
   "note": "",
   "by": ""
  },
  {
   "id": "s7",
-  "name": "Lampada Goku",
+  "name": "Ocean Lamp",
   "cat": "📜 Casa & Arredo",
   "level": "🔥 Lo voglio tanto",
-  "price": null,
+  "price": 62,
   "link": "https://amzn.eu/d/05NgtauP",
   "note": "",
   "by": ""
@@ -251,30 +251,30 @@
  },
  {
   "id": "s26",
-  "name": "Calzini Adidas",
+  "name": "adidas Unisex",
   "cat": "👒 Stile & Moda",
-  "level": "🔥 Lo voglio tanto",
-  "price": null,
+  "level": "🧭 Carino",
+  "price": 13,
   "link": "https://amzn.eu/d/02HCWwqP",
-  "note": "",
+  "note": "42-43",
   "by": ""
  },
  {
   "id": "s27",
-  "name": "Nike",
+  "name": "Nike Everyday",
   "cat": "👒 Stile & Moda",
-  "level": "🔥 Lo voglio tanto",
-  "price": null,
+  "level": "🧭 Carino",
+  "price": 15,
   "link": "https://amzn.eu/d/0f3UpcOh",
-  "note": "",
+  "note": "42-43",
   "by": ""
  },
  {
   "id": "s28",
-  "name": "Nike Quarter",
+  "name": "Nike One Quarter",
   "cat": "👒 Stile & Moda",
-  "level": "🔥 Lo voglio tanto",
-  "price": null,
+  "level": "🧭 Carino",
+  "price": 12,
   "link": "https://amzn.eu/d/0f2Pse3t",
   "note": "",
   "by": ""
@@ -284,7 +284,7 @@
   "name": "Cintura Levi’s",
   "cat": "👒 Stile & Moda",
   "level": "🔥 Lo voglio tanto",
-  "price": null,
+  "price": 25,
   "link": "https://amzn.eu/d/0bPvQAtk",
   "note": "Taglia 95 cm",
   "by": ""
@@ -294,7 +294,7 @@
   "name": "Costume Luffy Wano",
   "cat": "👒 Stile & Moda",
   "level": "🔥 Lo voglio tanto",
-  "price": null,
+  "price": 69,
   "link": "https://luffy-store.com/Prodotto/costume-cosplay-luffy-wano/",
   "note": "",
   "by": ""
